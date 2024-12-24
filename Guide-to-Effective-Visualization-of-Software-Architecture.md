@@ -1,7 +1,3 @@
-## Guide to Effective Visualization of Software Architecture
-
----
-
 ## Introduction
 
 ## Purpose of This Guide
